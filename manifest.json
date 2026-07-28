@@ -1,0 +1,22 @@
+{
+  "name": "我的工作台",
+  "short_name": "工作台",
+  "description": "个人每日计划 · 视频拆解 · 健身训练 · 番茄钟 · 习惯打卡",
+  "start_url": "/daily-planner.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f2ed",
+  "theme_color": "#f5f2ed",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
